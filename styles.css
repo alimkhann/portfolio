@@ -310,3 +310,13 @@ a.image-link {
     margin-top: 30px;
   }
 }
+
+.project-preview{position:relative;isolation:isolate}
+.project-preview .shot{position:relative;aspect-ratio:16 / 9;overflow:hidden;background:#0c0a09}
+.project-preview .shot :is(img,video){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.project-preview .shot video{opacity:0;pointer-events:none}
+.project-preview .shot video.showing{opacity:1}
+.project-preview .shot img.covered{opacity:0}
+.project-preview-control{position:absolute;right:10px;bottom:10px;min-height:44px;padding:0 12px;border-radius:999px;
+ background:#141211db;border:1px solid #ffffff55;color:#fff;font:500 12px/1 system-ui,sans-serif;cursor:pointer}
+.project-preview-control:focus-visible{outline:2px solid #fff;outline-offset:3px}
