@@ -33,7 +33,7 @@ function selectFormat(){
 function load(video){
   if (video.hasAttribute('src')) return;
   const track = video === intro ? 'intro' : 'loop';
-  video.src = `assets/hadithly-canyon-v1/hadithly-${track}-${width}${codec}`;
+  video.src = `assets/hadithly-canyon-v1/hadithly-${track}-${width}${video === intro ? "-v2" : ""}${codec}`;
 }
 async function sync(){
   const id=++version;
